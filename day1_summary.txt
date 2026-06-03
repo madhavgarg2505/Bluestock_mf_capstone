@@ -1,0 +1,10 @@
+Day 1 Data Quality Summary
+
+- Loaded 10 datasets successfully.
+- Live NAV API working.
+- Retrieved NAV for 5 selected schemes.
+- Fund master dataset explored.
+- AMFI code validation completed.
+- Missing AMFI codes: 0
+
+Data quality appears good.
